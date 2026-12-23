@@ -9,16 +9,10 @@
   </h2>
 
   <div class="skillset">
-    {% for skill in skills.toolset %}
+    {% for skill in skills.groups %}
     <div class="item">
-      <h3 class="level-title">{{ skill.name }}</h3>
-      {% assign skill_level = 'width: ' | append: skill.level %}
-      <div class="level-bar">
-        <div class="level-bar-inner" style="{{skill_level}}"></div>
-      </div>
-      <!--//level-bar-->
+      <strong>{{ skill.category | escape }}:</strong> {{ skill.items | escape }}
     </div>
-    <!--//item-->
     {% endfor %}
   </div>
 </section>

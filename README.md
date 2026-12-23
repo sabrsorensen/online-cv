@@ -25,6 +25,21 @@ I have made this into a Jekyll Theme. Checkout the live demo [here](https://onli
 
 ## Installation
 
+### Nix development shell
+
+From this repository, install the gems from `Gemfile.lock` and serve the site:
+
+```sh
+nix run .#install
+nix run
+```
+
+`nix develop` opens a shell with Ruby, Bundler, and the native libraries needed by the gems. Gems are installed into the ignored `vendor/bundle` directory. If you use direnv, run `direnv allow` to enter the shell automatically.
+
+The local preview is at <http://localhost:4000/online-cv/>.
+
+### Other installation methods
+
 * [Fork](https://github.com/sharu725/online-cv/fork) the repository;
 * Go to settings and set master branch as Github Pages source;
 * Your new site should be ready at `https://<username>.github.io/online-cv/`;

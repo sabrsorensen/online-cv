@@ -1,286 +1,109 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
-
 sidebar:
-  position: right # position of the sidebar : left or right
-  about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
-  education: True # set to False if you want education in main section instead of in sidebar
-
-  # Profile information
-  name: Alan Doe
-  tagline: Full Stack Developer
-  avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
-
-  # Sidebar links
-  email: example@email.com
-  phone: 012 345 6789
-  timezone: America/Cancun # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
-  citizenship:
-  website: https://example.com/ # Include the full website URL, including "http://" or "https://".
-  linkedin: alandoe
-  xing: alandoe
-  github: jekyll
-  telegram: # add your nickname without '@' sign
-  gitlab:
-  bitbucket:
-  bluesky: '@jekyllrb.bsky.social' # Specify your full Bluesky handle
-  twitter: '@jekyllrb'
-  stack-overflow: # Number/Username, e.g. 123456/alandoe
-  codewars:
-  goodreads: # Number-Username, e.g. 123456-alandoe
-  mastodon: # Please include your full Mastodon link here.
-  hackerrank: # Please provide your HackerRank username.
-  leetcode: # Please provide your LeetCode username.
-  pdf: # Add a PDF link here if you want to include a PDF custom version in your resume.
-
-  languages:
-    title: Languages
-    info:
-    - idiom: English
-      level: Native
-
-    - idiom: French
-      level: Professional
-
-    - idiom: Spanish
-      level: Professional
-
-  interests:
-    title: Interests
-    info:
-    - item: Climbing
-      link:
-
-
-    - item: Snowboarding
-      link:
-
-
-    - item: Cooking
-      link:
-
+  position: right
+  about: false
+  education: false
+  name: Sam Sorensen
+  tagline: Backend and Platform Software Engineer
+  location: Middleton, ID
+  email: jobs@sam.nesneros.space
+  github: sabrsorensen
 
 career-profile:
-  title: Career Profile
-  summary: |
-    Summarise your career here lorem ipsum dolor sit amet, consectetuer
-    adipiscing elit. You can [download this free resume/CV template here]().
-    Aenean commodo ligula eget dolor aenean massa. Cum sociis natoque
-    penatibus et magnis dis parturient montes, nascetur ridiculus mus.
-    Donec quam felis, ultricies nec, pellentesque eu.
-    Second paragraph if required.
+  title: Professional Summary
+  summary: >
+    Backend and platform software engineer with experience designing and implementing .NET APIs, asynchronous service integrations, cloud-hosted data workflows, and software for connected health devices. Experienced across C#/.NET, Python, Azure, Service Bus, Cosmos DB, Airflow, SQL, and Linux. Background in systems integration, distributed-storage testing, and production operations informs how I diagnose complex behavior across services and devices.
+
+skills:
+  title: Technical Skills
+  groups:
+    - category: Languages
+      items: C#, Python, C++, PowerShell, Perl, Bash, SQL
+    - category: Backend & Integration
+      items: .NET, REST APIs, HTTP, SOAP, Azure Service Bus, microservices, asynchronous processing, idempotent delivery, retry and status reconciliation
+    - category: Cloud & Data
+      items: Microsoft Azure, App Service, Azure VMs, Azure Blob Storage, Azure Table Storage, Azure Key Vault, Cosmos DB, SQL Server, Snowflake
+    - category: Data & Workflow
+      items: Apache Airflow, ETL, data validation, transformation, deduplication, XLSX generation
+    - category: Observability
+      items: OpenTelemetry, Application Insights, Log Analytics
+    - category: DevOps
+      items: Azure DevOps, GitHub Actions, Docker, Nix/NixOS, Git, SVN, CI/CD, secrets management, deployment automation
+    - category: Systems & Embedded
+      items: Linux/RHEL, Windows, Buildroot, U-Boot, SWUpdate, Raspberry Pi, SCSI, Fibre Channel, iSCSI, FCoE, NVMe
+
+experiences:
+  title: Professional Experience
+  info:
+    - role: Software Engineer II
+      time: January 2022–Present
+      company: Higi SH · Chicago, IL
+      details: |
+        - Develop and maintain .NET services supporting a field network of roughly 4,000 health-measurement kiosks and connected devices, spanning device provisioning, health-reading ingestion, authentication/authorization, vendor integrations, and service reliability.
+        - Implemented multiple data migrations involving Azure Table Storage, SQL Server hosted on an Azure VM, and Cosmos DB, supporting the platform's transition toward cloud-native data services.
+        - Built a Cosmos DB-backed subsystem for storing and distributing per-kiosk firewall-rule profiles, enabling device-specific network configurations required by telehealth video-conferencing capabilities.
+        - Built .NET APIs and Cosmos DB models for client-configurable telehealth booking flows, provider and queue-manager administration, and role-restricted conference session access.
+        - Improved kiosk reliability by skipping duplicate commands and updating superseded package commands, building a process monitor that restarts a crashed kiosk shell, and adding telemetry, on-call alerts, and remote diagnostic bundles.
+        - Took ownership of Airflow infrastructure running in Docker containers on Azure App Service; deployed three isolated instances supporting approximately 25 DAGs and maintained Airflow across 2.x and 3.x releases.
+        - Configured Airflow to read connections and variables from Azure Key Vault and use Snowflake key-pair authentication through its Key Vault secrets backend.
+        - Automated lead-list processing from SFTP and blob storage through validation, transformation, deduplication, XLSX generation, delivery, and notification, replacing a manually executed file-preparation workflow.
+        - Built a queue-backed integration from Airflow lead workflows to Five9, with idempotent delivery, bounded retries, status reconciliation, and per-record quality-control results.
+        - Modernized TypeScript build pipelines from Node.js 8 to 24.
+        - Built opt-in automated pull-request review workflows across GitHub Actions and Azure DevOps, with PR-head validation, credentials retrieved through Azure OIDC and Key Vault, and advisory inline feedback.
+    - role: Software Development Engineer in Test
+      time: December 2018–January 2022
+      company: Healthwise, Inc. · Boise, ID
+      details: |
+        - Developed integration tests for APIs supporting retrieval of medical content across multiple formats, contexts, and locales, validating service behavior through HTTP requests and response verification.
+        - Designed and implemented test cases and supporting infrastructure for a new Azure-hosted platform with a new product architecture, test framework, and deployment environment.
+        - Designed and implemented cloud CI/CD pipelines, configured build and test agents, and migrated workflows from on-premises infrastructure to Azure DevOps and GitHub Actions.
+        - Implemented a production C# library for publishing and consuming Azure Service Bus queue and topic messages, enabling asynchronous event processing after API requests.
+        - Developed and maintained .NET Framework and .NET Core integration/system test suites supporting service-level validation and release confidence.
+    - role: Systems Software Engineer V
+      time: July 2013–December 2018
+      company: Hewlett Packard Enterprise · Boise, ID
+      details: |
+        - Developed C++ integration tests and configuration/control logic for 3PAR Remote Copy, validating synchronous, periodic, and asynchronous replication, failover, recovery, restore, and data integrity across multi-array Linux/RHEL environments.
+        - Worked with storage arrays and Linux hosts using Fibre Channel, iSCSI, FCoE, and NVMe configurations; investigated synchronization, readback, command-formatting, and feature-implementation defects.
+        - Owned integration testing for disaster-recovery workflows and Synchronous Long Distance replication, designing feature- and patch-targeted scenarios and collaborating with developers to resolve ambiguous behavior.
+        - Independently ported a shared storage-release automation framework from Perl to Python, preserving reusable interfaces, test lifecycle, registration, result modeling, logging, and command abstractions used by multiple test teams.
+        - Automated nightly firmware/software qualification across approximately 200–300 test suites and up to 200 heterogeneous test hosts, including array preparation, test execution, cleanup, failure recovery, result collection, and publication.
+        - Reimplemented and enhanced test scheduling to account for the relative rarity of host hardware and feature configurations, improving specialized-host utilization, reducing duplicate and manually curated runs, increasing execution frequency, and shortening test-plan completion time.
+
+projects:
+  title: Selected Projects
+  assignments:
+    - title: Nix-Based Fleet Configuration Management
+      link: https://github.com/sabrsorensen/nix-dendrites
+      tagline: Personal infrastructure project
+      details: |
+        - Built a NixOS/Nix-based configuration management system to declaratively provision and maintain a heterogeneous personal fleet of laptops, Raspberry Pi and other servers, and a Steam Deck.
+        - Applied reproducible, declarative configuration principles to keep divergent hardware and use cases consistent from a single source of truth.
+    - title: Embedded Linux OTA Update Platform
+      link: https://sabrsorensen.github.io/projects/hawkbit_ota/hawkbit-ota.html
+      tagline: Personal proof of concept · Raspberry Pi 4
+      details: |
+        - Built a 64-bit Buildroot-based Raspberry Pi 4 Linux image and a self-hosted hawkBit deployment for over-the-air software updates.
+        - Integrated SWUpdate's Suricatta client with hawkBit and configured U-Boot to install updates to the inactive A/B root partition and boot the newly updated slot.
+        - Implemented a startup health check and boot-count-based rollback; demonstrated a successful update and automatic recovery from an intentionally broken update, with results reported to hawkBit.
+        - Automated image and update-package creation in a reproducible Nix-based build environment.
+
 education:
   title: Education
   info:
-  - degree: MSc in Computer Science
-    university: University of London
-    time: 2011 - 2012
-    details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
-  - degree: BSc in Applied Mathematics
-    university: Bristol University
-    time: 2007 - 2011
-    details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
+    - degree: Bachelor of Science, Computer Science
+      university: Montana State University
+      time: May 2012
+      details: |
+        Minor: Computer Engineering
 
-experiences:
-  title: Experiences
-  info:
-  - role: Lead Developer
-    time: 2015 - Present
-    company: Startup Hubs, San Francisco
-    details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem. Nulla consequat massa quis
-      enim. Donec pede justo. Sed ut perspiciatis unde omnis iste natus
-      error sit voluptatem accusantium doloremque laudantium, totam rem
-      aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
-      architecto beatae vitae dicta sunt explicabo.
-        - Bullet point
-        - Bullet point
-  - role: Senior Software Engineer
-    time: 2014 - 2015
-    company: Google, London
-    details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem.
-        - Bullet point
-        - Bullet point
-  - role: UI Developer
-    time: 2012 - 2014
-    company: Amazon, London
-    details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem.
-        - Bullet point
-        - Bullet point
-
-certifications:
-  title: Certifications
-  list:
-  - name: CV Builder
-    start: 2020
-    end: 2021
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.google.com
-    credentialname: Google
-    details: |
-      Details about cert. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
-
-      Second paragraph. Sed eleifend enim ante, vitae efficitur purus
-      fringilla vel. Ut euismod, sem sed vulputate venenatis,
-      justo diam viverra velit, sed rhoncus leo leo eu justo.
-      Suspendisse placerat risus ante, sed porta nisi blandit at.
-  - name: Git learning
-    start: 2019
-    end:
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.github.com
-    credentialname: Github
-    details: |
-      Older certification. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
-
-projects:
-  title: Projects
-  intro: >
-    You can list your side projects in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-  assignments:
-  - title: Velocity
-    link: "#hook"
-    tagline: "A responsive website template designed to help startups promote, market and sell their products."
-
-  - title: DevStudio
-    link: "#"
-    tagline: "A responsive website template designed to help web developers/designers market their services."
-
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-oss:
-  title: OSS Contributions
-  intro: >
-    You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-  contributions:
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
+        Relevant coursework: Embedded Systems, Language Design and Compilation, Database Theory, Software Engineering, Networks
 
 publications:
-  title: Publications
-  intro: |
-    You can list your publications in this section. Lorem ipsum dolor sit
-    amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-    bibendum fringilla a eu lectus.
+  title: Publication
   papers:
-  - title: The Art of Computer Programming
-    link: "#"
-    authors: Donald E. Knuth
-    conference: Addison-Wesley, 1968
-
-  - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
-    link: "#"
-    authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
-    conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
-
-  - title: A syntax directed compiler for Algol 60
-    link: "#"
-    authors: Edgar T. Irons
-    conference: "Comm. ACM 4 (1961), 51–55"
-
-recommendations:
-  title: Recommendations
-  list:
-  - person: Yareli Perez
-    email: perezyareli@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      Alan Doe is a super employee!
-  - person: Lara Henderson
-    email: larah@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      I would like to work with Alan Doe again!
-
-      He is a great employee!
-
-skills:
-  title: Skills &amp; Proficiency
-
-  toolset:
-  - name: Python & Django
-    level: 98%
-
-  - name: Javascript & jQuery
-    level: 98%
-
-  - name: Angular
-    level: 98%
-
-  - name: HTML5 & CSS
-    level: 95%
-
-  - name: Ruby on Rails
-    level: 85%
-
-  - name: Sketch & Photoshop
-    level: 60%
+    - title: Atmospheric Profiling Sensing Module
+      authors: S. Sorensen and N. Little
+      conference: Presented at the 2nd Annual Academic High Altitude Balloon Conference, 2011
 
 footer: >
   Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
