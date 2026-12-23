@@ -3,10 +3,12 @@ sidebar:
   about: false
   education: false
   name: Sam Sorensen
+  avatar: profile.png
   tagline: Backend and Platform Software Engineer
   location: Middleton, ID
   email: jobs@sam.nesneros.space
   github: sabrsorensen
+  linkedin: thissamsorensen
 
 career-profile:
   title: Professional Summary
